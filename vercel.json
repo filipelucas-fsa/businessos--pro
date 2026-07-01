@@ -1,0 +1,14 @@
+<<<<<<< HEAD
+﻿{"outputDirectory":"."}
+=======
+{
+  "buildCommand": "printf 'window.NVIDIA_API_KEY = '\\''%s'\\'';\\n' \"${NVIDIA_API_KEY:-}\" > js/env-init.js",
+  "outputDirectory": ".",
+  "rewrites": [
+    {
+      "source": "/api/nvidia/(.*)",
+      "destination": "https://integrate.api.nvidia.com/$1"
+    }
+  ]
+}
+>>>>>>> a8146b1e47ab9b285456b3f264b8ed2a51abead3
